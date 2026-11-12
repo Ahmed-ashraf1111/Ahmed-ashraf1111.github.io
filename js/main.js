@@ -157,6 +157,48 @@ const translations = {
     "alu.g5.alt":
       "Alumni portal graduate area in dark mode with Arabic interface",
 
+    "dom.label": "Full-stack web app",
+    "dom.title": "Domus Real Estate Platform",
+    "dom.desc":
+      "A real estate platform with a public website for browsing and searching properties, and a staff workspace where admins and agents manage listings, leads, visits and deals. Every inquiry on a property becomes a lead in the CRM automatically. Deployed live on Vercel.",
+    "dom.live": "Live demo",
+    "dom.f1":
+      "Public site with search, filters, property details and an inquiry form",
+    "dom.f2":
+      "Admin and agent roles, agents only see their own leads, visits and deals",
+    "dom.f3":
+      "CRM with lead stages, notes, assignment and a simplified property match engine",
+    "dom.f4":
+      "Visit scheduling with conflict warnings, and deals linked to property, lead and agent",
+    "dom.f5":
+      "Arabic (RTL) and English (LTR) with dark mode, and 55 automated tests",
+    "dom.problem":
+      "A small real estate agency needs one place to publish properties, receive inquiries from the website, follow up with clients, schedule visits and track deals, while each agent only sees his own work.",
+    "dom.solution":
+      "A public website and a role-based workspace on one API. Every website inquiry creates a lead linked to the property, an admin assigns it to an agent, and the agent moves it through stages, schedules visits and opens deals.",
+    "dom.arch":
+      "The React interface talks to an Express REST API with JWT authentication. Images are stored on Cloudinary, the database is PostgreSQL on Neon, and both the API and the frontend are hosted on Vercel.",
+    "dom.c1":
+      "Role-based access: agents only see the leads, visits and deals that belong to them.",
+    "dom.c2":
+      "Warning about visit conflicts when the same agent is already booked at that time.",
+    "dom.c3":
+      "Keeping the property status in sync with deals: booking reserves a property, closing sells or rents it.",
+    "dom.c4":
+      "Scoring properties against a lead's budget, city, type, bedrooms and purpose in the match engine.",
+    "dom.result":
+      "A working MVP covering the public site, property management with image upload, a lead pipeline, visits, deals and a dashboard, backed by 55 automated tests and deployed live.",
+    "dom.g1.cap": "Public home page with search",
+    "dom.g2.cap": "Property details with inquiry form",
+    "dom.g3.cap": "Workspace dashboard",
+    "dom.g4.cap": "Leads pipeline",
+    "dom.g5.cap": "Deals",
+    "dom.g1.alt": "Domus public home page with a property search box",
+    "dom.g2.alt": "Domus property details page with an inquiry form",
+    "dom.g3.alt": "Domus workspace dashboard with statistics and charts",
+    "dom.g4.alt": "Domus leads table with stages and agents",
+    "dom.g5.alt": "Domus deals page with offers and stages",
+
     "edu.eyebrow": "Education",
     "edu.title": "Education and training",
     "edu.iti.date": "Summer training, Jul - Aug 2026",
@@ -222,7 +264,7 @@ const translations = {
     "hero.coreStack": "التقنيات الأساسية",
     "hero.photoAlt": "صورة شخصية لأحمد أشرف",
     "hero.apiAria": "مثال على استجابة API عن أحمد",
-    "stats.projects": "مشروعان متكاملان",
+    "stats.projects": "ثلاثة مشاريع متكاملة",
     "stats.stack": "التقنيات الرئيسية",
     "stats.rtl": "دعم الاتجاهين من اليمين إلى اليسار ومن اليسار إلى اليمين",
 
@@ -341,6 +383,47 @@ const translations = {
     "alu.g3.alt": "مصفوفة الأدوار والصلاحيات في بوابة الخريجين",
     "alu.g4.alt": "نافذة الملف الشخصي للخريج في البوابة",
     "alu.g5.alt": "منطقة الخريجين في البوابة بالوضع الداكن وبالواجهة العربية",
+
+    "dom.label": "تطبيق ويب متكامل",
+    "dom.title": "منصة Domus العقارية",
+    "dom.desc":
+      "منصة عقارية تضم موقعًا عامًا لتصفح العقارات والبحث عنها، ومساحة عمل للموظفين يدير فيها المديرون والوكلاء العقارات والعملاء المحتملين والزيارات والصفقات. يتحول كل استفسار عن عقار إلى عميل محتمل في نظام CRM تلقائيًا. تم نشرها على Vercel.",
+    "dom.live": "عرض مباشر",
+    "dom.f1": "موقع عام مع البحث والتصفية وصفحة تفاصيل العقار ونموذج استفسار",
+    "dom.f2":
+      "أدوار المدير والوكيل، ولا يرى الوكيل إلا العملاء والزيارات والصفقات الخاصة به",
+    "dom.f3":
+      "نظام CRM بمراحل للعملاء المحتملين وملاحظات وتعيين، ومحرك مطابقة مبسط للعقارات",
+    "dom.f4":
+      "جدولة الزيارات مع تنبيه التعارض، وصفقات مرتبطة بالعقار والعميل والوكيل",
+    "dom.f5":
+      "عربي (من اليمين إلى اليسار) وإنجليزي (من اليسار إلى اليمين) مع وضع داكن، و55 اختبارًا آليًا",
+    "dom.problem":
+      "تحتاج وكالة عقارية صغيرة إلى مكان واحد لنشر العقارات واستقبال الاستفسارات من الموقع ومتابعة العملاء وجدولة الزيارات وتتبع الصفقات، على أن يرى كل وكيل عمله فقط.",
+    "dom.solution":
+      "موقع عام ومساحة عمل قائمة على الأدوار فوق واجهة API واحدة. كل استفسار من الموقع ينشئ عميلًا محتملًا مرتبطًا بالعقار، ويعيّنه المدير لوكيل، ويحرّكه الوكيل بين المراحل ويجدول الزيارات ويفتح الصفقات.",
+    "dom.arch":
+      "تتصل واجهة React بواجهة Express REST API مع المصادقة باستخدام JWT. تُخزَّن الصور على Cloudinary، وقاعدة البيانات PostgreSQL على Neon، وتُستضاف واجهة API والواجهة الأمامية على Vercel.",
+    "dom.c1":
+      "التحكم في الوصول حسب الأدوار: لا يرى الوكيل إلا العملاء والزيارات والصفقات التي تخصه.",
+    "dom.c2":
+      "تنبيه تعارض الزيارات عندما يكون الوكيل نفسه محجوزًا في الوقت ذاته.",
+    "dom.c3":
+      "مزامنة حالة العقار مع الصفقات: الحجز يحجز العقار، وإتمام الصفقة يبيعه أو يؤجره.",
+    "dom.c4":
+      "تقييم العقارات حسب ميزانية العميل والمدينة والنوع وعدد الغرف والغرض في محرك المطابقة.",
+    "dom.result":
+      "نسخة أولية عاملة تشمل الموقع العام وإدارة العقارات مع رفع الصور ومسار العملاء المحتملين والزيارات والصفقات ولوحة التحكم، مدعومة بـ 55 اختبارًا آليًا ومنشورة على الإنترنت.",
+    "dom.g1.cap": "الصفحة الرئيسية العامة مع البحث",
+    "dom.g2.cap": "تفاصيل العقار مع نموذج الاستفسار",
+    "dom.g3.cap": "لوحة تحكم مساحة العمل",
+    "dom.g4.cap": "مسار العملاء المحتملين",
+    "dom.g5.cap": "الصفقات",
+    "dom.g1.alt": "الصفحة الرئيسية العامة في Domus مع مربع بحث عن العقارات",
+    "dom.g2.alt": "صفحة تفاصيل عقار في Domus مع نموذج استفسار",
+    "dom.g3.alt": "لوحة تحكم مساحة العمل في Domus مع الإحصائيات والرسوم",
+    "dom.g4.alt": "جدول العملاء المحتملين في Domus مع المراحل والوكلاء",
+    "dom.g5.alt": "صفحة الصفقات في Domus مع العروض والمراحل",
 
     "edu.eyebrow": "التعليم",
     "edu.title": "التعليم والتدريب",
@@ -756,6 +839,11 @@ const paletteItems = [
     selector: ".project-reverse",
   },
   {
+    label: "Domus Real Estate Platform",
+    group: "Project",
+    selector: "#domus",
+  },
+  {
     label: "Source code: Inventory system",
     group: "Link",
     href: "https://github.com/Ahmed-ashraf1111/inventory-sales-management-system",
@@ -764,6 +852,11 @@ const paletteItems = [
     label: "Source code: Alumni Portal",
     group: "Link",
     href: "https://github.com/Maloka-119/Alumni-Portal-project-GP",
+  },
+  {
+    label: "Live demo: Domus",
+    group: "Link",
+    href: "https://domus-app-brown.vercel.app",
   },
   {
     label: "GitHub profile",
@@ -804,6 +897,8 @@ const paletteArabic = {
   "Capital University Alumni Portal": "بوابة خريجي جامعة العاصمة",
   "Source code: Inventory system": "الكود المصدري: نظام المخزون",
   "Source code: Alumni Portal": "الكود المصدري: بوابة الخريجين",
+  "Domus Real Estate Platform": "منصة Domus العقارية",
+  "Live demo: Domus": "عرض مباشر: Domus",
   "GitHub profile": "ملف GitHub الشخصي",
   "LinkedIn profile": "ملف LinkedIn الشخصي",
   "Send an email": "إرسال بريد إلكتروني",
