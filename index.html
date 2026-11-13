@@ -290,10 +290,123 @@
         <p class="eyebrow" data-i18n="proj.eyebrow">Projects</p>
         <h2 data-i18n="proj.title">Selected work</h2>
 
-        <!-- Project 1: Inventory System -->
-        <article class="project">
+        <!-- Project 1: Domus -->
+        <article class="project" id="domus">
           <div class="project-info">
-            <p class="project-label" data-i18n="inv.label">Full-stack SaaS</p>
+            <p class="project-label" data-i18n="dom.label">Full-stack web app · VIREleo</p>
+            <h3 data-i18n="dom.title">Domus Real Estate Platform</h3>
+            <p data-i18n="dom.desc">
+              A real estate platform with a public website for browsing and searching properties, and a staff workspace where admins and agents manage listings, leads, visits and deals. Every inquiry on a property becomes a lead in the CRM automatically. Deployed live on Vercel.
+            </p>
+            <ul class="feature-list">
+              <li data-i18n="dom.f1">Public site with search, filters, property details and an inquiry form</li>
+              <li data-i18n="dom.f2">Admin and agent roles, agents only see their own leads, visits and deals</li>
+              <li data-i18n="dom.f3">CRM with lead stages, notes, assignment and a simplified property match engine</li>
+              <li data-i18n="dom.f4">Visit scheduling with conflict warnings, and deals linked to property, lead and agent</li>
+              <li data-i18n="dom.f5">Arabic (RTL) and English (LTR) with dark mode, and 55 automated tests</li>
+            </ul>
+            <ul class="tags">
+              <li>React</li>
+              <li>Vite</li>
+              <li>Tailwind CSS</li>
+              <li>shadcn/ui</li>
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>PostgreSQL</li>
+              <li>JWT</li>
+            </ul>
+
+            <!-- Case study, opens and closes without any JavaScript -->
+            <details class="case-study">
+              <summary data-i18n="case.summary">Case study</summary>
+
+              <div class="case-grid">
+                <div class="case-block">
+                  <h4 data-i18n="case.problem">Problem</h4>
+                  <p data-i18n="dom.problem">
+                    A small real estate agency needs one place to publish properties, receive inquiries from the website, follow up with clients, schedule visits and track deals, while each agent only sees his own work.
+                  </p>
+                </div>
+
+                <div class="case-block">
+                  <h4 data-i18n="case.solution">Solution</h4>
+                  <p data-i18n="dom.solution">
+                    A public website and a role-based workspace on one API. Every website inquiry creates a lead linked to the property, an admin assigns it to an agent, and the agent moves it through stages, schedules visits and opens deals.
+                  </p>
+                </div>
+
+                <div class="case-block case-wide">
+                  <h4 data-i18n="case.architecture">Architecture</h4>
+                  <ol class="arch-flow">
+                    <li>React + Vite</li>
+                    <li>Express REST API</li>
+                    <li>PostgreSQL</li>
+                  </ol>
+                  <p data-i18n="dom.arch">
+                    The React interface talks to an Express REST API with JWT authentication. Images are stored on Cloudinary, the database is PostgreSQL on Neon, and both the API and the frontend are hosted on Vercel.
+                  </p>
+
+                  <!-- Opens the database diagram in the lightbox -->
+                  <div class="cert-gallery" data-gallery="domus-erd">
+                    <button class="shot cert-card arch-card" data-full="images/domus-erd.svg" data-caption="Domus database: 10 tables and their relations" data-i18n-attr="data-caption:dom.erd.caption">
+                      <img src="images/domus-erd.svg" alt="Entity relationship diagram of the Domus database showing 10 tables and the relations between them" loading="lazy" data-i18n-attr="alt:dom.erd.alt">
+                      <span class="cert-text">
+                        <strong data-i18n="dom.erd.title">Database diagram</strong>
+                        <span data-i18n="dom.erd.sub">10 tables and their relations</span>
+                        <span class="cert-link" data-i18n="case.viewDiagram">View diagram</span>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="case-block case-wide">
+                  <h4 data-i18n="case.challenges">Challenges</h4>
+                  <ul class="case-list">
+                    <li data-i18n="dom.c1">Role-based access: agents only see the leads, visits and deals that belong to them.</li>
+                    <li data-i18n="dom.c2">Warning about visit conflicts when the same agent is already booked at that time.</li>
+                    <li data-i18n="dom.c3">Keeping the property status in sync with deals: booking reserves a property, closing sells or rents it.</li>
+                    <li data-i18n="dom.c4">Scoring properties against a lead's budget, city, type, bedrooms and purpose in the match engine.</li>
+                  </ul>
+                </div>
+
+                <div class="case-block case-wide">
+                  <h4 data-i18n="case.result">Result</h4>
+                  <p data-i18n="dom.result">
+                    A working MVP covering the public site, property management with image upload, a lead pipeline, visits, deals and a dashboard, backed by 55 automated tests and deployed live.
+                  </p>
+                </div>
+              </div>
+            </details>
+
+            <div class="project-links">
+              <a href="https://domus-app-brown.vercel.app" target="_blank" rel="noopener" class="btn btn-primary btn-sm" data-i18n="dom.live">Live demo</a>
+              <a href="https://github.com/Ahmed-ashraf1111/domus" target="_blank" rel="noopener" class="btn btn-ghost btn-sm" data-i18n="proj.source">Source code</a>
+            </div>
+          </div>
+
+          <div class="gallery" data-gallery="domus">
+            <button class="shot shot-main" data-full="images/domus-1-home.png" data-caption="Public home page with search" data-i18n-attr="data-caption:dom.g1.cap">
+              <img src="images/domus-1-home.png" alt="Domus public home page with a property search box" loading="lazy" data-i18n-attr="alt:dom.g1.alt">
+            </button>
+            <button class="shot" data-full="images/domus-2-details.jpg" data-caption="Property details with inquiry form" data-i18n-attr="data-caption:dom.g2.cap">
+              <img src="images/domus-2-details.jpg" alt="Domus property details page with an inquiry form" loading="lazy" data-i18n-attr="alt:dom.g2.alt">
+            </button>
+            <button class="shot" data-full="images/domus-3-dashboard.jpg" data-caption="Workspace dashboard" data-i18n-attr="data-caption:dom.g3.cap">
+              <img src="images/domus-3-dashboard.jpg" alt="Domus workspace dashboard with statistics and charts" loading="lazy" data-i18n-attr="alt:dom.g3.alt">
+            </button>
+            <button class="shot" data-full="images/domus-4-leads.jpg" data-caption="Leads pipeline" data-i18n-attr="data-caption:dom.g4.cap">
+              <img src="images/domus-4-leads.jpg" alt="Domus leads table with stages and agents" loading="lazy" data-i18n-attr="alt:dom.g4.alt">
+            </button>
+            <button class="shot" data-full="images/domus-5-deals.jpg" data-caption="Deals" data-i18n-attr="data-caption:dom.g5.cap">
+              <img src="images/domus-5-deals.jpg" alt="Domus deals page with offers and stages" loading="lazy" data-i18n-attr="alt:dom.g5.alt">
+            </button>
+          </div>
+        </article>
+
+        <!-- Project 2: Inventory System -->
+        <article class="project project-reverse">
+          <div class="project-info">
+            <p class="project-label" data-i18n="inv.label">Full-stack SaaS · Freelance</p>
             <h3 data-i18n="inv.title">Inventory and Sales Management System</h3>
             <p data-i18n="inv.desc">
               A multi-tenant system that lets a store manage products, suppliers,
@@ -413,8 +526,8 @@
           </div>
         </article>
 
-        <!-- Project 2: Alumni Portal -->
-        <article class="project project-reverse">
+        <!-- Project 3: Alumni Portal -->
+        <article class="project">
           <div class="project-info">
             <p class="project-label" data-i18n="alu.label">Graduation project</p>
             <h3 data-i18n="alu.title">Capital University Alumni Portal</h3>
@@ -532,118 +645,6 @@
             </button>
             <button class="shot" data-full="images/alumni-5-user-dark.png" data-caption="Graduate area in dark mode" data-i18n-attr="data-caption:alu.g5.cap">
               <img src="images/alumni-5-user-dark.png" alt="Alumni portal graduate area in dark mode with Arabic interface" loading="lazy" data-i18n-attr="alt:alu.g5.alt">
-            </button>
-          </div>
-        </article>
-
-        <!-- Project 3: Domus -->
-        <article class="project" id="domus">
-          <div class="project-info">
-            <p class="project-label" data-i18n="dom.label">Full-stack web app</p>
-            <h3 data-i18n="dom.title">Domus Real Estate Platform</h3>
-            <p data-i18n="dom.desc">
-              A real estate platform with a public website for browsing and searching properties, and a staff workspace where admins and agents manage listings, leads, visits and deals. Every inquiry on a property becomes a lead in the CRM automatically. Deployed live on Vercel.
-            </p>
-            <ul class="feature-list">
-              <li data-i18n="dom.f1">Public site with search, filters, property details and an inquiry form</li>
-              <li data-i18n="dom.f2">Admin and agent roles, agents only see their own leads, visits and deals</li>
-              <li data-i18n="dom.f3">CRM with lead stages, notes, assignment and a simplified property match engine</li>
-              <li data-i18n="dom.f4">Visit scheduling with conflict warnings, and deals linked to property, lead and agent</li>
-              <li data-i18n="dom.f5">Arabic (RTL) and English (LTR) with dark mode, and 55 automated tests</li>
-            </ul>
-            <ul class="tags">
-              <li>React</li>
-              <li>Vite</li>
-              <li>Tailwind CSS</li>
-              <li>shadcn/ui</li>
-              <li>Node.js</li>
-              <li>Express</li>
-              <li>PostgreSQL</li>
-              <li>JWT</li>
-            </ul>
-
-            <!-- Case study, opens and closes without any JavaScript -->
-            <details class="case-study">
-              <summary data-i18n="case.summary">Case study</summary>
-
-              <div class="case-grid">
-                <div class="case-block">
-                  <h4 data-i18n="case.problem">Problem</h4>
-                  <p data-i18n="dom.problem">
-                    A small real estate agency needs one place to publish properties, receive inquiries from the website, follow up with clients, schedule visits and track deals, while each agent only sees his own work.
-                  </p>
-                </div>
-
-                <div class="case-block">
-                  <h4 data-i18n="case.solution">Solution</h4>
-                  <p data-i18n="dom.solution">
-                    A public website and a role-based workspace on one API. Every website inquiry creates a lead linked to the property, an admin assigns it to an agent, and the agent moves it through stages, schedules visits and opens deals.
-                  </p>
-                </div>
-
-                <div class="case-block case-wide">
-                  <h4 data-i18n="case.architecture">Architecture</h4>
-                  <ol class="arch-flow">
-                    <li>React + Vite</li>
-                    <li>Express REST API</li>
-                    <li>PostgreSQL</li>
-                  </ol>
-                  <p data-i18n="dom.arch">
-                    The React interface talks to an Express REST API with JWT authentication. Images are stored on Cloudinary, the database is PostgreSQL on Neon, and both the API and the frontend are hosted on Vercel.
-                  </p>
-
-                  <!-- Opens the database diagram in the lightbox -->
-                  <div class="cert-gallery" data-gallery="domus-erd">
-                    <button class="shot cert-card arch-card" data-full="images/domus-erd.svg" data-caption="Domus database: 10 tables and their relations" data-i18n-attr="data-caption:dom.erd.caption">
-                      <img src="images/domus-erd.svg" alt="Entity relationship diagram of the Domus database showing 10 tables and the relations between them" loading="lazy" data-i18n-attr="alt:dom.erd.alt">
-                      <span class="cert-text">
-                        <strong data-i18n="dom.erd.title">Database diagram</strong>
-                        <span data-i18n="dom.erd.sub">10 tables and their relations</span>
-                        <span class="cert-link" data-i18n="case.viewDiagram">View diagram</span>
-                      </span>
-                    </button>
-                  </div>
-                </div>
-
-                <div class="case-block case-wide">
-                  <h4 data-i18n="case.challenges">Challenges</h4>
-                  <ul class="case-list">
-                    <li data-i18n="dom.c1">Role-based access: agents only see the leads, visits and deals that belong to them.</li>
-                    <li data-i18n="dom.c2">Warning about visit conflicts when the same agent is already booked at that time.</li>
-                    <li data-i18n="dom.c3">Keeping the property status in sync with deals: booking reserves a property, closing sells or rents it.</li>
-                    <li data-i18n="dom.c4">Scoring properties against a lead's budget, city, type, bedrooms and purpose in the match engine.</li>
-                  </ul>
-                </div>
-
-                <div class="case-block case-wide">
-                  <h4 data-i18n="case.result">Result</h4>
-                  <p data-i18n="dom.result">
-                    A working MVP covering the public site, property management with image upload, a lead pipeline, visits, deals and a dashboard, backed by 55 automated tests and deployed live.
-                  </p>
-                </div>
-              </div>
-            </details>
-
-            <div class="project-links">
-              <a href="https://domus-app-brown.vercel.app" target="_blank" rel="noopener" class="btn btn-primary btn-sm" data-i18n="dom.live">Live demo</a>
-            </div>
-          </div>
-
-          <div class="gallery" data-gallery="domus">
-            <button class="shot shot-main" data-full="images/domus-1-home.png" data-caption="Public home page with search" data-i18n-attr="data-caption:dom.g1.cap">
-              <img src="images/domus-1-home.png" alt="Domus public home page with a property search box" loading="lazy" data-i18n-attr="alt:dom.g1.alt">
-            </button>
-            <button class="shot" data-full="images/domus-2-details.jpg" data-caption="Property details with inquiry form" data-i18n-attr="data-caption:dom.g2.cap">
-              <img src="images/domus-2-details.jpg" alt="Domus property details page with an inquiry form" loading="lazy" data-i18n-attr="alt:dom.g2.alt">
-            </button>
-            <button class="shot" data-full="images/domus-3-dashboard.jpg" data-caption="Workspace dashboard" data-i18n-attr="data-caption:dom.g3.cap">
-              <img src="images/domus-3-dashboard.jpg" alt="Domus workspace dashboard with statistics and charts" loading="lazy" data-i18n-attr="alt:dom.g3.alt">
-            </button>
-            <button class="shot" data-full="images/domus-4-leads.jpg" data-caption="Leads pipeline" data-i18n-attr="data-caption:dom.g4.cap">
-              <img src="images/domus-4-leads.jpg" alt="Domus leads table with stages and agents" loading="lazy" data-i18n-attr="alt:dom.g4.alt">
-            </button>
-            <button class="shot" data-full="images/domus-5-deals.jpg" data-caption="Deals" data-i18n-attr="data-caption:dom.g5.cap">
-              <img src="images/domus-5-deals.jpg" alt="Domus deals page with offers and stages" loading="lazy" data-i18n-attr="alt:dom.g5.alt">
             </button>
           </div>
         </article>

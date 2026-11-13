@@ -73,7 +73,7 @@ const translations = {
     "case.viewDiagram": "View diagram",
     "case.viewCert": "View certificate",
 
-    "inv.label": "Full-stack SaaS",
+    "inv.label": "Full-stack SaaS · Freelance",
     "inv.title": "Inventory and Sales Management System",
     "inv.desc":
       "A multi-tenant system that lets a store manage products, suppliers, customers, purchase invoices and sales invoices. Stock updates automatically through database transactions, and invoices can be voided with the stock effect reversed.",
@@ -157,7 +157,7 @@ const translations = {
     "alu.g5.alt":
       "Alumni portal graduate area in dark mode with Arabic interface",
 
-    "dom.label": "Full-stack web app",
+    "dom.label": "Full-stack web app · VIREleo",
     "dom.title": "Domus Real Estate Platform",
     "dom.desc":
       "A real estate platform with a public website for browsing and searching properties, and a staff workspace where admins and agents manage listings, leads, visits and deals. Every inquiry on a property becomes a lead in the CRM automatically. Deployed live on Vercel.",
@@ -308,7 +308,7 @@ const translations = {
     "case.viewDiagram": "عرض المخطط",
     "case.viewCert": "عرض الشهادة",
 
-    "inv.label": "نظام SaaS متكامل",
+    "inv.label": "نظام SaaS متكامل · فريلانس",
     "inv.title": "نظام إدارة المخزون والمبيعات",
     "inv.desc":
       "نظام متعدد المتاجر يتيح للمتجر إدارة المنتجات والموردين والعملاء وفواتير الشراء وفواتير البيع. يتحدّث المخزون تلقائيًا عبر معاملات قاعدة البيانات، ويمكن إلغاء الفواتير مع عكس أثرها على المخزون.",
@@ -389,7 +389,7 @@ const translations = {
     "alu.g4.alt": "نافذة الملف الشخصي للخريج في البوابة",
     "alu.g5.alt": "منطقة الخريجين في البوابة بالوضع الداكن وبالواجهة العربية",
 
-    "dom.label": "تطبيق ويب متكامل",
+    "dom.label": "تطبيق ويب متكامل · VIREleo",
     "dom.title": "منصة Domus العقارية",
     "dom.desc":
       "منصة عقارية تضم موقعًا عامًا لتصفح العقارات والبحث عنها، ومساحة عمل للموظفين يدير فيها المديرون والوكلاء العقارات والعملاء المحتملين والزيارات والصفقات. يتحول كل استفسار عن عقار إلى عميل محتمل في نظام CRM تلقائيًا. تم نشرها على Vercel.",
@@ -841,12 +841,12 @@ const paletteItems = [
   {
     label: "Inventory and Sales Management System",
     group: "Project",
-    selector: ".project:not(.project-reverse)",
+    selector: ".project:has([data-gallery='inventory'])",
   },
   {
     label: "Capital University Alumni Portal",
     group: "Project",
-    selector: ".project-reverse",
+    selector: ".project:has([data-gallery='alumni'])",
   },
   {
     label: "Domus Real Estate Platform",
@@ -862,6 +862,11 @@ const paletteItems = [
     label: "Source code: Alumni Portal",
     group: "Link",
     href: "https://github.com/Maloka-119/Alumni-Portal-project-GP",
+  },
+  {
+    label: "Source code: Domus",
+    group: "Link",
+    href: "https://github.com/Ahmed-ashraf1111/domus",
   },
   {
     label: "Live demo: Domus",
@@ -907,6 +912,7 @@ const paletteArabic = {
   "Capital University Alumni Portal": "بوابة خريجي جامعة العاصمة",
   "Source code: Inventory system": "الكود المصدري: نظام المخزون",
   "Source code: Alumni Portal": "الكود المصدري: بوابة الخريجين",
+  "Source code: Domus": "الكود المصدري: Domus",
   "Domus Real Estate Platform": "منصة Domus العقارية",
   "Live demo: Domus": "عرض مباشر: Domus",
   "GitHub profile": "ملف GitHub الشخصي",
