@@ -198,6 +198,11 @@ const translations = {
     "dom.g3.alt": "Domus workspace dashboard with statistics and charts",
     "dom.g4.alt": "Domus leads table with stages and agents",
     "dom.g5.alt": "Domus deals page with offers and stages",
+    "dom.erd.caption": "Domus database: 10 tables and their relations",
+    "dom.erd.alt":
+      "Entity relationship diagram of the Domus database showing 10 tables and the relations between them",
+    "dom.erd.title": "Database diagram",
+    "dom.erd.sub": "10 tables and their relations",
 
     "edu.eyebrow": "Education",
     "edu.title": "Education and training",
@@ -424,6 +429,11 @@ const translations = {
     "dom.g3.alt": "لوحة تحكم مساحة العمل في Domus مع الإحصائيات والرسوم",
     "dom.g4.alt": "جدول العملاء المحتملين في Domus مع المراحل والوكلاء",
     "dom.g5.alt": "صفحة الصفقات في Domus مع العروض والمراحل",
+    "dom.erd.caption": "قاعدة بيانات Domus: 10 جداول وعلاقاتها",
+    "dom.erd.alt":
+      "مخطط علاقات الكيانات لقاعدة بيانات Domus، ويوضح 10 جداول والعلاقات بينها",
+    "dom.erd.title": "مخطط قاعدة البيانات",
+    "dom.erd.sub": "10 جداول وعلاقاتها",
 
     "edu.eyebrow": "التعليم",
     "edu.title": "التعليم والتدريب",

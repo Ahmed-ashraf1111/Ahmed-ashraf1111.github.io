@@ -1,0 +1,262 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 1320" width="1180" height="1320" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+<title id="t">Domus ERD</title>
+<desc id="d">Entity relationship diagram of the Domus real estate database: agencies, users, contacts, properties, property media, leads, activities, visits, deals and deal events.</desc>
+<defs>
+  <linearGradient id="hd" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#2563eb"/>
+    <stop offset="1" stop-color="#0e8fb0"/>
+  </linearGradient>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+    <path d="M0 0 L10 5 L0 10 z" fill="#22d3ee"/>
+  </marker>
+</defs>
+<style>
+  text { font-family: "Segoe UI", Arial, sans-serif; }
+  .th { font-size: 14px; font-weight: 700; fill: #ffffff; }
+  .col { font-size: 12.5px; fill: #e6eaf2; }
+  .fk { fill: #22d3ee; }
+  .pk { fill: #fbbf24; }
+  .tag { font-size: 10px; font-weight: 700; }
+  .lbl { font-size: 11px; fill: #94a3b8; }
+  .note { font-size: 12px; fill: #94a3b8; }
+  .line { stroke: #22d3ee; stroke-width: 1.6; fill: none; marker-end: url(#arr); }
+</style>
+<rect width="1180" height="1320" rx="16" fill="#080c14"/>
+<path class="line" marker-end="url(#arr)" d="M140 192 L140 290"/>
+<text class="lbl" x="148" y="245" text-anchor="start">property_id</text>
+<path class="line" marker-end="url(#arr)" d="M590 290 L590 214"/>
+<text class="lbl" x="598" y="258" text-anchor="start">contact_id</text>
+<path class="line" marker-end="url(#arr)" d="M1040 290 L1040 214"/>
+<text class="lbl" x="1048" y="258" text-anchor="start">agency_id</text>
+<path class="line" marker-end="url(#arr)" d="M480 420 L250 420"/>
+<text class="lbl" x="365" y="412" text-anchor="middle">property_id</text>
+<path class="line" marker-end="url(#arr)" d="M700 420 L930 420"/>
+<text class="lbl" x="815" y="412" text-anchor="middle">assigned_agent_id</text>
+<path class="line" marker-end="url(#arr)" d="M140 700 L140 628"/>
+<text class="lbl" x="148" y="670" text-anchor="start">property_id</text>
+<path class="line" marker-end="url(#arr)" d="M590 700 L590 584"/>
+<text class="lbl" x="598" y="646" text-anchor="start">lead_id</text>
+<path class="line" marker-end="url(#arr)" d="M1040 700 L1040 496"/>
+<text class="lbl" x="1048" y="600" text-anchor="start">agent_id</text>
+<path class="line" marker-end="url(#arr)" d="M140 1066 L140 994"/>
+<text class="lbl" x="148" y="1034" text-anchor="start">deal_id</text>
+<g>
+<rect x="30" y="30" width="220" height="162" rx="10" fill="#111827" stroke="#334155" stroke-width="1"/>
+<path d="M30 60 V40 a10 10 0 0 1 10 -10 H240 a10 10 0 0 1 10 10 V60 Z" fill="url(#hd)"/>
+<text class="th" x="42" y="50">property_media</text>
+<text class="col" x="42" y="75">id</text>
+<text class="tag pk" x="238" y="75" text-anchor="end">PK</text>
+<rect x="31" y="82" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col fk" x="42" y="97">property_id</text>
+<text class="tag fk" x="238" y="97" text-anchor="end">FK</text>
+<text class="col" x="42" y="119">file_url</text>
+<rect x="31" y="126" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="42" y="141">caption</text>
+<text class="col" x="42" y="163">sort_order</text>
+<rect x="31" y="170" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="42" y="185">is_cover</text>
+</g>
+<g>
+<rect x="480" y="30" width="220" height="184" rx="10" fill="#111827" stroke="#334155" stroke-width="1"/>
+<path d="M480 60 V40 a10 10 0 0 1 10 -10 H690 a10 10 0 0 1 10 10 V60 Z" fill="url(#hd)"/>
+<text class="th" x="492" y="50">contacts</text>
+<text class="col" x="492" y="75">id</text>
+<text class="tag pk" x="688" y="75" text-anchor="end">PK</text>
+<rect x="481" y="82" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col fk" x="492" y="97">agency_id</text>
+<text class="tag fk" x="688" y="97" text-anchor="end">FK</text>
+<text class="col" x="492" y="119">full_name</text>
+<rect x="481" y="126" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="492" y="141">phone</text>
+<text class="col" x="492" y="163">email</text>
+<rect x="481" y="170" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="492" y="185">notes</text>
+<text class="col" x="492" y="207">created_at</text>
+</g>
+<g>
+<rect x="930" y="30" width="220" height="184" rx="10" fill="#111827" stroke="#334155" stroke-width="1"/>
+<path d="M930 60 V40 a10 10 0 0 1 10 -10 H1140 a10 10 0 0 1 10 10 V60 Z" fill="url(#hd)"/>
+<text class="th" x="942" y="50">agencies</text>
+<text class="col" x="942" y="75">id</text>
+<text class="tag pk" x="1138" y="75" text-anchor="end">PK</text>
+<rect x="931" y="82" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="942" y="97">name</text>
+<text class="col" x="942" y="119">slug</text>
+<rect x="931" y="126" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="942" y="141">phone</text>
+<text class="col" x="942" y="163">email</text>
+<rect x="931" y="170" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="942" y="185">default_currency</text>
+<text class="col" x="942" y="207">created_at</text>
+</g>
+<g>
+<rect x="30" y="290" width="220" height="338" rx="10" fill="#111827" stroke="#334155" stroke-width="1"/>
+<path d="M30 320 V300 a10 10 0 0 1 10 -10 H240 a10 10 0 0 1 10 10 V320 Z" fill="url(#hd)"/>
+<text class="th" x="42" y="310">properties</text>
+<text class="col" x="42" y="335">id</text>
+<text class="tag pk" x="238" y="335" text-anchor="end">PK</text>
+<rect x="31" y="342" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col fk" x="42" y="357">agency_id</text>
+<text class="tag fk" x="238" y="357" text-anchor="end">FK</text>
+<text class="col fk" x="42" y="379">assigned_agent_id</text>
+<text class="tag fk" x="238" y="379" text-anchor="end">FK</text>
+<rect x="31" y="386" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col fk" x="42" y="401">created_by</text>
+<text class="tag fk" x="238" y="401" text-anchor="end">FK</text>
+<text class="col" x="42" y="423">reference_code</text>
+<rect x="31" y="430" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="42" y="445">slug</text>
+<text class="col" x="42" y="467">title</text>
+<rect x="31" y="474" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="42" y="489">purpose</text>
+<text class="col" x="42" y="511">property_type</text>
+<rect x="31" y="518" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="42" y="533">price</text>
+<text class="col" x="42" y="555">bedrooms</text>
+<rect x="31" y="562" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="42" y="577">city</text>
+<text class="col" x="42" y="599">status</text>
+<rect x="31" y="606" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="42" y="621">is_published</text>
+</g>
+<g>
+<rect x="480" y="290" width="220" height="294" rx="10" fill="#111827" stroke="#334155" stroke-width="1"/>
+<path d="M480 320 V300 a10 10 0 0 1 10 -10 H690 a10 10 0 0 1 10 10 V320 Z" fill="url(#hd)"/>
+<text class="th" x="492" y="310">leads</text>
+<text class="col" x="492" y="335">id</text>
+<text class="tag pk" x="688" y="335" text-anchor="end">PK</text>
+<rect x="481" y="342" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col fk" x="492" y="357">agency_id</text>
+<text class="tag fk" x="688" y="357" text-anchor="end">FK</text>
+<text class="col fk" x="492" y="379">contact_id</text>
+<text class="tag fk" x="688" y="379" text-anchor="end">FK</text>
+<rect x="481" y="386" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col fk" x="492" y="401">property_id</text>
+<text class="tag fk" x="688" y="401" text-anchor="end">FK</text>
+<text class="col fk" x="492" y="423">assigned_agent_id</text>
+<text class="tag fk" x="688" y="423" text-anchor="end">FK</text>
+<rect x="481" y="430" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="492" y="445">source</text>
+<text class="col" x="492" y="467">purpose</text>
+<rect x="481" y="474" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="492" y="489">budget_min</text>
+<text class="col" x="492" y="511">budget_max</text>
+<rect x="481" y="518" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="492" y="533">preferred_city</text>
+<text class="col" x="492" y="555">stage</text>
+<rect x="481" y="562" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="492" y="577">created_at</text>
+</g>
+<g>
+<rect x="930" y="290" width="220" height="206" rx="10" fill="#111827" stroke="#334155" stroke-width="1"/>
+<path d="M930 320 V300 a10 10 0 0 1 10 -10 H1140 a10 10 0 0 1 10 10 V320 Z" fill="url(#hd)"/>
+<text class="th" x="942" y="310">users</text>
+<text class="col" x="942" y="335">id</text>
+<text class="tag pk" x="1138" y="335" text-anchor="end">PK</text>
+<rect x="931" y="342" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col fk" x="942" y="357">agency_id</text>
+<text class="tag fk" x="1138" y="357" text-anchor="end">FK</text>
+<text class="col" x="942" y="379">full_name</text>
+<rect x="931" y="386" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="942" y="401">email</text>
+<text class="col" x="942" y="423">password_hash</text>
+<rect x="931" y="430" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="942" y="445">role</text>
+<text class="col" x="942" y="467">status</text>
+<rect x="931" y="474" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="942" y="489">created_at</text>
+</g>
+<g>
+<rect x="30" y="700" width="220" height="294" rx="10" fill="#111827" stroke="#334155" stroke-width="1"/>
+<path d="M30 730 V710 a10 10 0 0 1 10 -10 H240 a10 10 0 0 1 10 10 V730 Z" fill="url(#hd)"/>
+<text class="th" x="42" y="720">deals</text>
+<text class="col" x="42" y="745">id</text>
+<text class="tag pk" x="238" y="745" text-anchor="end">PK</text>
+<rect x="31" y="752" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col fk" x="42" y="767">agency_id</text>
+<text class="tag fk" x="238" y="767" text-anchor="end">FK</text>
+<text class="col fk" x="42" y="789">property_id</text>
+<text class="tag fk" x="238" y="789" text-anchor="end">FK</text>
+<rect x="31" y="796" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col fk" x="42" y="811">lead_id</text>
+<text class="tag fk" x="238" y="811" text-anchor="end">FK</text>
+<text class="col fk" x="42" y="833">agent_id</text>
+<text class="tag fk" x="238" y="833" text-anchor="end">FK</text>
+<rect x="31" y="840" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="42" y="855">stage</text>
+<text class="col" x="42" y="877">offer_amount</text>
+<rect x="31" y="884" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="42" y="899">agreed_amount</text>
+<text class="col" x="42" y="921">expected_close_date</text>
+<rect x="31" y="928" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="42" y="943">notes</text>
+<text class="col" x="42" y="965">created_at</text>
+<rect x="31" y="972" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="42" y="987">updated_at</text>
+</g>
+<g>
+<rect x="480" y="700" width="220" height="184" rx="10" fill="#111827" stroke="#334155" stroke-width="1"/>
+<path d="M480 730 V710 a10 10 0 0 1 10 -10 H690 a10 10 0 0 1 10 10 V730 Z" fill="url(#hd)"/>
+<text class="th" x="492" y="720">activities</text>
+<text class="col" x="492" y="745">id</text>
+<text class="tag pk" x="688" y="745" text-anchor="end">PK</text>
+<rect x="481" y="752" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col fk" x="492" y="767">agency_id</text>
+<text class="tag fk" x="688" y="767" text-anchor="end">FK</text>
+<text class="col fk" x="492" y="789">lead_id</text>
+<text class="tag fk" x="688" y="789" text-anchor="end">FK</text>
+<rect x="481" y="796" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col fk" x="492" y="811">user_id</text>
+<text class="tag fk" x="688" y="811" text-anchor="end">FK</text>
+<text class="col" x="492" y="833">activity_type</text>
+<rect x="481" y="840" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="492" y="855">body</text>
+<text class="col" x="492" y="877">created_at</text>
+</g>
+<g>
+<rect x="930" y="700" width="220" height="272" rx="10" fill="#111827" stroke="#334155" stroke-width="1"/>
+<path d="M930 730 V710 a10 10 0 0 1 10 -10 H1140 a10 10 0 0 1 10 10 V730 Z" fill="url(#hd)"/>
+<text class="th" x="942" y="720">visits</text>
+<text class="col" x="942" y="745">id</text>
+<text class="tag pk" x="1138" y="745" text-anchor="end">PK</text>
+<rect x="931" y="752" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col fk" x="942" y="767">agency_id</text>
+<text class="tag fk" x="1138" y="767" text-anchor="end">FK</text>
+<text class="col fk" x="942" y="789">property_id</text>
+<text class="tag fk" x="1138" y="789" text-anchor="end">FK</text>
+<rect x="931" y="796" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col fk" x="942" y="811">lead_id</text>
+<text class="tag fk" x="1138" y="811" text-anchor="end">FK</text>
+<text class="col fk" x="942" y="833">agent_id</text>
+<text class="tag fk" x="1138" y="833" text-anchor="end">FK</text>
+<rect x="931" y="840" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="942" y="855">starts_at</text>
+<text class="col" x="942" y="877">ends_at</text>
+<rect x="931" y="884" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="942" y="899">status</text>
+<text class="col" x="942" y="921">notes</text>
+<rect x="931" y="928" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="942" y="943">outcome</text>
+<text class="col" x="942" y="965">created_at</text>
+</g>
+<g>
+<rect x="30" y="1066" width="220" height="162" rx="10" fill="#111827" stroke="#334155" stroke-width="1"/>
+<path d="M30 1096 V1076 a10 10 0 0 1 10 -10 H240 a10 10 0 0 1 10 10 V1096 Z" fill="url(#hd)"/>
+<text class="th" x="42" y="1086">deal_events</text>
+<text class="col" x="42" y="1111">id</text>
+<text class="tag pk" x="238" y="1111" text-anchor="end">PK</text>
+<rect x="31" y="1118" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col fk" x="42" y="1133">deal_id</text>
+<text class="tag fk" x="238" y="1133" text-anchor="end">FK</text>
+<text class="col" x="42" y="1155">old_stage</text>
+<rect x="31" y="1162" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="42" y="1177">new_stage</text>
+<text class="col fk" x="42" y="1199">changed_by</text>
+<text class="tag fk" x="238" y="1199" text-anchor="end">FK</text>
+<rect x="31" y="1206" width="218" height="22" fill="#ffffff" fill-opacity="0.03"/>
+<text class="col" x="42" y="1221">created_at</text>
+</g>
+<text class="note" x="30" y="1262">Arrows point to the referenced table. Seven tables carry agency_id (FK to agencies.id), so every record belongs to one agency.</text>
+<text class="note" x="30" y="1280">Not drawn: agent_id, assigned_agent_id, created_by, user_id and changed_by also reference users.id, and visits and deals also reference leads and properties.</text>
+<text class="note" x="30" y="1298">Only the main columns of properties and leads are shown.</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTozOTQwMzY2ZS0zZmRmLTQ2NWMtYWJhNi02MmI1YzM1NzJkYzMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaJJdJA9ppCFF1aY6k5Wfg6wAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo5ZjA3NmE3My02MDQ4LTQ2ZTUtYTE2Zi0zOTY4YWQ3MDBkNjZscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoCjFWBD9/2ip89I9pH1U8nwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggDZkpaa9qbSOaygg8traIAV/L9OfzyxUJQ6S4U4ifgUmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIACMzYnC4/ySkqLP1E6Gg4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGxBOctcq3wIK0cTaup8ZQ9kNXc/YSZT3oIyTlqRrqnTZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GT2JZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjM5NDAzNjZlLTNmZGYtNDY1Yy1hYmE2LTYyYjVjMzU3MmRjMy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmUwYmMzMTIzLTA0ZmUtNGYyNi05NWYyLWZjNzYzZWY4MGEyY3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCANmSlpr2ptI5rKCDy2togBX8v05/PLFQlDpLhTiJ+BSaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggqYY0ce8sf4YYqPtE7GUVfASSYDWeV4lEV5Md+fwCreeiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggA3n1oQfu8W1oY9LG4zlCTOmMRMj+1x0wx0nCFCsDL2N0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQFq56AvIEiiiWlZ/uM+ZVNxF2r9wi94u8rb8jO7jMV/jSOMJkvvRdwbv5JoEwaPFFrq8tUCp90B8SBMUJnKn4Qk=</c2pa:manifest></metadata></svg>

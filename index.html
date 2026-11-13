@@ -591,6 +591,18 @@
                   <p data-i18n="dom.arch">
                     The React interface talks to an Express REST API with JWT authentication. Images are stored on Cloudinary, the database is PostgreSQL on Neon, and both the API and the frontend are hosted on Vercel.
                   </p>
+
+                  <!-- Opens the database diagram in the lightbox -->
+                  <div class="cert-gallery" data-gallery="domus-erd">
+                    <button class="shot cert-card arch-card" data-full="images/domus-erd.svg" data-caption="Domus database: 10 tables and their relations" data-i18n-attr="data-caption:dom.erd.caption">
+                      <img src="images/domus-erd.svg" alt="Entity relationship diagram of the Domus database showing 10 tables and the relations between them" loading="lazy" data-i18n-attr="alt:dom.erd.alt">
+                      <span class="cert-text">
+                        <strong data-i18n="dom.erd.title">Database diagram</strong>
+                        <span data-i18n="dom.erd.sub">10 tables and their relations</span>
+                        <span class="cert-link" data-i18n="case.viewDiagram">View diagram</span>
+                      </span>
+                    </button>
+                  </div>
                 </div>
 
                 <div class="case-block case-wide">
