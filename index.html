@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title data-i18n="meta.title">Ahmed Ashraf | Full-Stack Developer</title>
-  <meta name="description" content="Portfolio of Ahmed Ashraf, a software engineer building full-stack web applications with React, Node.js and PostgreSQL." data-i18n-attr="content:meta.desc">
+  <meta name="description" content="Portfolio of Ahmed Ashraf, a software engineer building full-stack web applications with React, Node.js, PostgreSQL and ASP.NET Core." data-i18n-attr="content:meta.desc">
   <meta name="theme-color" content="#080c14">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
   <!-- Link preview for LinkedIn, WhatsApp and other apps -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Ahmed Ashraf | Full-Stack Developer">
-  <meta property="og:description" content="Portfolio of Ahmed Ashraf, a software engineer building full-stack web applications with React, Node.js and PostgreSQL.">
+  <meta property="og:description" content="Portfolio of Ahmed Ashraf, a software engineer building full-stack web applications with React, Node.js, PostgreSQL and ASP.NET Core.">
   <meta property="og:url" content="https://ahmed-ashraf1111.github.io/">
   <meta property="og:image" content="https://ahmed-ashraf1111.github.io/images/ahmed.jpg">
   <meta name="twitter:card" content="summary">
@@ -68,14 +68,14 @@
             <p class="hero-text" data-i18n="hero.text">
               I design and develop complete systems, from the database and REST API
               to a clean, responsive interface. My work focuses on React, Node.js
-              and PostgreSQL, with real features like authentication, permissions
-              and multi-language support.
+              and PostgreSQL, plus ASP.NET Core MVC with SQL Server, with real
+              features like authentication, permissions and multi-language support.
             </p>
 
             <div class="hero-actions">
               <a href="#projects" class="btn btn-primary" data-i18n="hero.cta1">View my work</a>
               <a href="#contact" class="btn btn-ghost" data-i18n="hero.cta2">Get in touch</a>
-              <a href="Ahmed-Ashraf-CV.pdf" class="btn btn-ghost" download data-i18n="hero.cv">Download CV</a>
+              <a href="Ahmed-Ashraf-CV.pdf" class="btn btn-ghost" target="_blank" rel="noopener" data-i18n="hero.cv">Download CV</a>
             </div>
 
             <div class="core-stack">
@@ -86,6 +86,7 @@
                 <li>React</li>
                 <li>PostgreSQL</li>
                 <li>JWT</li>
+                <li>ASP.NET Core</li>
               </ul>
             </div>
           </div>
@@ -111,7 +112,7 @@
   "name": "Ahmed Ashraf",
   "role": "Software Engineer",
   "stack": ["Node.js", "React", "PostgreSQL"],
-  "projects": 3,
+  "projects": 4,
   "location": "Egypt",
   "open_to_work": true
 }</pre>
@@ -680,11 +681,61 @@
               <li>Chart.js</li>
               <li>Three.js</li>
               <li>Playwright</li>
-              <li>xUnit</li>
+                <li>xUnit</li>
             </ul>
 
+            <!-- Case study, opens and closes without any JavaScript -->
+            <details class="case-study">
+              <summary data-i18n="case.summary">Case study</summary>
+
+              <div class="case-grid">
+                <div class="case-block">
+                  <h4 data-i18n="case.problem">Problem</h4>
+                  <p data-i18n="sc.problem">
+                    Booking a clinic appointment is often done by phone, with no clear view of the doctor's free times, and clinics have no single place to manage doctors, staff and appointments.
+                  </p>
+                </div>
+
+                <div class="case-block">
+                  <h4 data-i18n="case.solution">Solution</h4>
+                  <p data-i18n="sc.solution">
+                    A web platform where a patient picks a specialty, chooses a doctor and books a day and time slot, while doctors, staff and admins manage everything from role-based dashboards and get live notifications.
+                  </p>
+                </div>
+
+                <div class="case-block case-wide">
+                  <h4 data-i18n="case.architecture">Architecture</h4>
+                  <ol class="arch-flow">
+                    <li>ASP.NET Core MVC</li>
+                    <li>EF Core</li>
+                    <li>SQL Server</li>
+                  </ol>
+                  <p data-i18n="sc.arch">
+                    An ASP.NET Core MVC application that uses Entity Framework Core with SQL Server. SignalR pushes notifications in real time, and the site is hosted live on a free host.
+                  </p>
+                </div>
+
+                <div class="case-block case-wide">
+                  <h4 data-i18n="case.challenges">Challenges</h4>
+                  <ul class="case-list">
+                    <li data-i18n="sc.c1">Supporting four roles (patient, doctor, staff and admin) with granular permissions for staff.</li>
+                    <li data-i18n="sc.c2">Preventing double booking of the same time slot, enforced with a unique index in the database.</li>
+                    <li data-i18n="sc.c3">Sending live notifications with SignalR.</li>
+                    <li data-i18n="sc.c4">Testing the system with unit, integration and end-to-end tests using xUnit and Playwright.</li>
+                  </ul>
+                </div>
+
+                <div class="case-block case-wide">
+                  <h4 data-i18n="case.result">Result</h4>
+                  <p data-i18n="sc.result">
+                    A working booking platform in English and Arabic with dark and light themes, doctor and admin dashboards with charts, and a reports page, deployed live.
+                  </p>
+                </div>
+              </div>
+            </details>
+
             <div class="project-links">
-              <a href="https://smartclinic-eg.runasp.net" target="_blank" rel="noopener" class="btn btn-primary btn-sm" data-i18n="dom.live">Live demo</a>
+              <a href="https://smartclinic-eg.runasp.net" target="_blank" rel="noopener" class="btn btn-primary btn-sm" data-i18n="sc.live">Live demo</a>
               <a href="https://github.com/Ahmed-ashraf1111/smart-clinic" target="_blank" rel="noopener" class="btn btn-ghost btn-sm" data-i18n="proj.source">Source code</a>
             </div>
           </div>

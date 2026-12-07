@@ -13,7 +13,7 @@ const translations = {
   en: {
     "meta.title": "Ahmed Ashraf | Full-Stack Developer",
     "meta.desc":
-      "Portfolio of Ahmed Ashraf, a software engineer building full-stack web applications with React, Node.js and PostgreSQL.",
+      "Portfolio of Ahmed Ashraf, a software engineer building full-stack web applications with React, Node.js, PostgreSQL and ASP.NET Core.",
     "nav.toggle": "Toggle navigation",
     "nav.about": "About",
     "nav.skills": "Skills",
@@ -27,7 +27,7 @@ const translations = {
     "hero.name": "Ahmed Ashraf",
     "hero.role": "Software Engineer",
     "hero.text":
-      "I design and develop complete systems, from the database and REST API to a clean, responsive interface. My work focuses on React, Node.js and PostgreSQL, with real features like authentication, permissions and multi-language support.",
+      "I design and develop complete systems, from the database and REST API to a clean, responsive interface. My work focuses on React, Node.js and PostgreSQL, plus ASP.NET Core MVC with SQL Server, with real features like authentication, permissions and multi-language support.",
     "hero.cta1": "View my work",
     "hero.cta2": "Get in touch",
     "hero.cv": "Download CV",
@@ -243,30 +243,52 @@ const translations = {
     "lightbox.close": "Close image",
     "lightbox.prev": "Previous image",
     "lightbox.next": "Next image",
+    "sc.live": "Live demo",
     "sc.label": "Full-stack web app · ASP.NET Core",
     "sc.title": "Smart Clinic: Appointment Booking System",
-    "sc.desc": "A clinic booking platform where patients find a doctor by specialty and book a time slot, doctors manage their schedules and appointments, and staff and admins oversee the system. Notifications arrive in real time, and the site works in English and Arabic. Deployed live on a free host.",
-    "sc.f1": "Day and time slot booking with live notifications through SignalR",
-    "sc.f2": "Roles for patients, doctors, staff and admin, with granular staff permissions",
-    "sc.f3": "Doctor and admin dashboards with statistics and charts, plus a reports page",
+    "sc.desc":
+      "A clinic booking platform where patients find a doctor by specialty and book a time slot, doctors manage their schedules and appointments, and staff and admins oversee the system. Notifications arrive in real time, and the site works in English and Arabic. Deployed live on a free host.",
+    "sc.f1":
+      "Day and time slot booking with live notifications through SignalR",
+    "sc.f2":
+      "Roles for patients, doctors, staff and admin, with granular staff permissions",
+    "sc.f3":
+      "Doctor and admin dashboards with statistics and charts, plus a reports page",
     "sc.f4": "English and Arabic (RTL) with dark and light themes",
     "sc.f5": "Unit, integration and end-to-end tests with xUnit and Playwright",
+    "sc.problem":
+      "Booking a clinic appointment is often done by phone, with no clear view of the doctor's free times, and clinics have no single place to manage doctors, staff and appointments.",
+    "sc.solution":
+      "A web platform where a patient picks a specialty, chooses a doctor and books a day and time slot, while doctors, staff and admins manage everything from role-based dashboards and get live notifications.",
+    "sc.arch":
+      "An ASP.NET Core MVC application that uses Entity Framework Core with SQL Server. SignalR pushes notifications in real time, and the site is hosted live on a free host.",
+    "sc.c1":
+      "Supporting four roles (patient, doctor, staff and admin) with granular permissions for staff.",
+    "sc.c2":
+      "Preventing double booking of the same time slot, enforced with a unique index in the database.",
+    "sc.c3": "Sending live notifications with SignalR.",
+    "sc.c4":
+      "Testing the system with unit, integration and end-to-end tests using xUnit and Playwright.",
+    "sc.result":
+      "A working booking platform in English and Arabic with dark and light themes, doctor and admin dashboards with charts, and a reports page, deployed live.",
     "sc.g1.cap": "Home page with the 3D specialty picker",
     "sc.g2.cap": "Doctors directory",
     "sc.g3.cap": "Booking with day and time slot picker",
     "sc.g4.cap": "Doctor dashboard",
     "sc.g5.cap": "Admin dashboard",
-    "sc.g1.alt": "Smart Clinic home page with a 3D human body for choosing a specialty",
+    "sc.g1.alt":
+      "Smart Clinic home page with a 3D human body for choosing a specialty",
     "sc.g2.alt": "Smart Clinic doctors page with six doctor cards",
     "sc.g3.alt": "Smart Clinic booking page with a day strip and time slots",
-    "sc.g4.alt": "Smart Clinic doctor dashboard with statistics and a last 7 days chart",
+    "sc.g4.alt":
+      "Smart Clinic doctor dashboard with statistics and a last 7 days chart",
     "sc.g5.alt": "Smart Clinic admin dashboard with statistics cards",
   },
 
   ar: {
     "meta.title": "أحمد أشرف | مطوّر Full-Stack",
     "meta.desc":
-      "الموقع الشخصي لأحمد أشرف، مهندس برمجيات يبني تطبيقات ويب متكاملة باستخدام React وNode.js وPostgreSQL.",
+      "الموقع الشخصي لأحمد أشرف، مهندس برمجيات يبني تطبيقات ويب متكاملة باستخدام React وNode.js وPostgreSQL وASP.NET Core.",
     "nav.toggle": "تبديل القائمة",
     "nav.about": "نبذة",
     "nav.skills": "المهارات",
@@ -280,14 +302,14 @@ const translations = {
     "hero.name": "أحمد أشرف",
     "hero.role": "مهندس برمجيات",
     "hero.text":
-      "أصمّم وأطوّر أنظمة متكاملة، بدءًا من قاعدة البيانات وواجهة REST API وصولًا إلى واجهة مستخدم نظيفة ومتجاوبة. يتركّز عملي على React، وNode.js، وPostgreSQL، مع ميزات حقيقية مثل المصادقة والصلاحيات ودعم تعدد اللغات.",
+      "أصمّم وأطوّر أنظمة متكاملة، بدءًا من قاعدة البيانات وواجهة REST API وصولًا إلى واجهة مستخدم نظيفة ومتجاوبة. يتركّز عملي على React، وNode.js، وPostgreSQL، إضافةً إلى ASP.NET Core MVC مع SQL Server، مع ميزات حقيقية مثل المصادقة والصلاحيات ودعم تعدد اللغات.",
     "hero.cta1": "شاهد أعمالي",
     "hero.cta2": "تواصل معي",
     "hero.cv": "تحميل السيرة الذاتية",
     "hero.coreStack": "التقنيات الأساسية",
     "hero.photoAlt": "صورة شخصية لأحمد أشرف",
     "hero.apiAria": "مثال على استجابة API عن أحمد",
-    "stats.projects": "ثلاثة مشاريع متكاملة",
+    "stats.projects": "مشاريع متكاملة",
     "stats.stack": "التقنيات الرئيسية",
     "stats.rtl": "دعم الاتجاهين من اليمين إلى اليسار ومن اليسار إلى اليمين",
 
@@ -490,24 +512,45 @@ const translations = {
     "lightbox.close": "إغلاق الصورة",
     "lightbox.prev": "الصورة السابقة",
     "lightbox.next": "الصورة التالية",
+    "sc.live": "عرض مباشر",
     "sc.label": "تطبيق ويب متكامل · ASP.NET Core",
     "sc.title": "العيادة الذكية: نظام حجز مواعيد العيادات",
-    "sc.desc": "منصة لحجز مواعيد العيادات، يبحث فيها المريض عن طبيب حسب التخصص ويحجز موعدًا، ويدير الأطباء جداولهم ومواعيدهم، ويشرف فريق العمل والمسؤول على النظام. تصل الإشعارات في الوقت الفعلي، ويعمل الموقع بالعربية والإنجليزية. منشور على استضافة مجانية.",
+    "sc.desc":
+      "منصة لحجز مواعيد العيادات، يبحث فيها المريض عن طبيب حسب التخصص ويحجز موعدًا، ويدير الأطباء جداولهم ومواعيدهم، ويشرف فريق العمل والمسؤول على النظام. تصل الإشعارات في الوقت الفعلي، ويعمل الموقع بالعربية والإنجليزية. منشور على استضافة مجانية.",
     "sc.f1": "حجز بالأيام والمواعيد مع إشعارات فورية عبر SignalR",
-    "sc.f2": "أدوار للمريض والطبيب وفريق العمل والمسؤول، مع صلاحيات دقيقة لفريق العمل",
+    "sc.f2":
+      "أدوار للمريض والطبيب وفريق العمل والمسؤول، مع صلاحيات دقيقة لفريق العمل",
     "sc.f3": "لوحات تحكم للطبيب والمسؤول بإحصائيات ورسوم بيانية، وصفحة تقارير",
     "sc.f4": "العربية (RTL) والإنجليزية مع الوضعين الداكن والفاتح",
-    "sc.f5": "اختبارات وحدة وتكامل وشاملة (xUnit, Playwright)",
+    "sc.f5":
+      "اختبارات وحدة وتكامل واختبارات شاملة باستخدام xUnit، Playwright في المشروع",
+    "sc.problem":
+      "غالبًا ما يتم حجز موعد العيادة بالهاتف دون رؤية واضحة لأوقات الطبيب المتاحة، وليس لدى العيادات مكان واحد لإدارة الأطباء وفريق العمل والمواعيد.",
+    "sc.solution":
+      "منصة ويب يختار فيها المريض التخصص ثم الطبيب ويحجز يومًا وموعدًا، بينما يدير الأطباء وفريق العمل والمسؤولون كل شيء من لوحات تحكم حسب الأدوار ويستقبلون إشعارات فورية.",
+    "sc.arch":
+      "تطبيق ASP.NET Core MVC يستخدم Entity Framework Core مع SQL Server. تدفع SignalR الإشعارات في الوقت الفعلي، والموقع منشور على استضافة مجانية.",
+    "sc.c1":
+      "دعم أربعة أدوار هي المريض والطبيب وفريق العمل والمسؤول، مع صلاحيات دقيقة لفريق العمل.",
+    "sc.c2":
+      "منع حجز نفس الموعد مرتين، وتم فرضه بقيد فريد على مستوى قاعدة البيانات.",
+    "sc.c3": "إرسال إشعارات فورية باستخدام SignalR.",
+    "sc.c4":
+      "اختبار النظام باختبارات وحدة وتكامل واختبارات شاملة باستخدام xUnit، Playwright في المشروع.",
+    "sc.result":
+      "منصة حجز عاملة بالعربية والإنجليزية مع الوضعين الداكن والفاتح، ولوحات تحكم للطبيب والمسؤول برسوم بيانية، وصفحة تقارير، ومنشورة على الإنترنت.",
     "sc.g1.cap": "الصفحة الرئيسية مع اختيار التخصص ثلاثي الأبعاد",
     "sc.g2.cap": "دليل الأطباء",
     "sc.g3.cap": "الحجز باختيار اليوم والموعد",
     "sc.g4.cap": "لوحة تحكم الطبيب",
     "sc.g5.cap": "لوحة تحكم المسؤول",
-    "sc.g1.alt": "الصفحة الرئيسية للعيادة الذكية مع جسم بشري ثلاثي الأبعاد لاختيار التخصص",
-    "sc.g2.alt": "صفحة الأطباء في العيادة الذكية بستة كروت",
+    "sc.g1.alt":
+      "الصفحة الرئيسية للعيادة الذكية مع جسم بشري ثلاثي الأبعاد لاختيار التخصص",
+    "sc.g2.alt": "صفحة الأطباء في العيادة الذكية بستة بطاقات",
     "sc.g3.alt": "صفحة الحجز في العيادة الذكية مع شريط الأيام والمواعيد",
-    "sc.g4.alt": "لوحة تحكم الطبيب في العيادة الذكية مع الإحصائيات ورسم آخر 7 أيام",
-    "sc.g5.alt": "لوحة تحكم المسؤول في العيادة الذكية مع كروت الإحصائيات",
+    "sc.g4.alt":
+      "لوحة تحكم الطبيب في العيادة الذكية مع الإحصائيات ورسم آخر 7 أيام",
+    "sc.g5.alt": "لوحة تحكم المسؤول في العيادة الذكية مع بطاقات الإحصائيات",
   },
 };
 
@@ -966,7 +1009,8 @@ const paletteArabic = {
   "Source code: Domus": "الكود المصدري: Domus",
   "Domus Real Estate Platform": "منصة Domus العقارية",
   "Live demo: Domus": "عرض مباشر: Domus",
-  "Smart Clinic: Appointment Booking System": "العيادة الذكية: نظام حجز المواعيد",
+  "Smart Clinic: Appointment Booking System":
+    "العيادة الذكية: نظام حجز مواعيد العيادات",
   "Source code: Smart Clinic": "الكود المصدري: العيادة الذكية",
   "Live demo: Smart Clinic": "عرض مباشر: العيادة الذكية",
   "GitHub profile": "ملف GitHub الشخصي",
