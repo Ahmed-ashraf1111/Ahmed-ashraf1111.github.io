@@ -26,5 +26,8 @@
 @media (max-width: 768px) {
   .stage { margin-bottom: 56px; }
   .thumbs { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; padding-bottom: 8px; }
-  .thumbs .shot { flex: 0 0 80%; scroll-snap-align: start; }
+  .thumbs .shot { flex: 0 0 80%; scroll-snap-align: start; aspect-ratio: auto; height: 200px; }
+  .thumbs .shot img { object-fit: contain; object-position: center; }
+  .showcase .project-links { display: grid; grid-template-columns: 1fr 1fr; }
+  .showcase .project-links a { grid-column: 1 / -1; }
 }
