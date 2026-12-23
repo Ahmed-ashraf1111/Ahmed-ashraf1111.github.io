@@ -285,7 +285,12 @@ showcases.forEach(function (p) {
 
 document.querySelectorAll("[data-video]").forEach(function (button) {
   button.addEventListener("click", function () {
-    openVideo(button.dataset.video);
+    // Phones get the full screen Drive player, the small popup is hard to use there
+    if (window.matchMedia("(max-width: 768px)").matches) {
+      window.open(drive + button.dataset.video + "/view", "_blank");
+    } else {
+      openVideo(button.dataset.video);
+    }
   });
 });
 
