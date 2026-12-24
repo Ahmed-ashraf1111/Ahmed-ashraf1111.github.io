@@ -892,6 +892,37 @@ document.querySelectorAll("[data-gallery]").forEach(function (gallery) {
 });
 
 lightboxImg.addEventListener("click", toggleZoom);
+
+// Swipe left or right to move between images (not while zoomed)
+let touchStartX = null;
+let touchStartY = null;
+
+lightbox.addEventListener(
+  "touchstart",
+  function (event) {
+    const oneFinger = event.touches.length === 1;
+    touchStartX = oneFinger ? event.touches[0].clientX : null;
+    touchStartY = oneFinger ? event.touches[0].clientY : null;
+  },
+  { passive: true },
+);
+
+lightbox.addEventListener("touchend", function (event) {
+  if (touchStartX === null || currentShots.length < 2) return;
+  if (lightbox.classList.contains("zoomed")) return;
+
+  const moveX = event.changedTouches[0].clientX - touchStartX;
+  const moveY = event.changedTouches[0].clientY - touchStartY;
+  touchStartX = null;
+
+  // Ignore taps and vertical moves
+  if (Math.abs(moveX) < 50 || Math.abs(moveX) < Math.abs(moveY)) return;
+
+  // In Arabic the direction is mirrored
+  const isRtl = lightbox.closest('[dir="rtl"]') !== null;
+  const goNext = isRtl ? moveX > 0 : moveX < 0;
+  showImage(currentIndex + (goNext ? 1 : -1));
+});
 closeBtn.addEventListener("click", closeLightbox);
 prevBtn.addEventListener("click", function () {
   showImage(currentIndex - 1);
