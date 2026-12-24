@@ -847,6 +847,9 @@ function showImage(index) {
 
 // Tap on the image to zoom in or out, so small text in diagrams can be read
 function toggleZoom() {
+  // Phone screenshots are tall, so they need a smaller zoomed width
+  const isTall = lightboxImg.naturalHeight > lightboxImg.naturalWidth;
+  lightbox.classList.toggle("tall", isTall);
   lightbox.classList.toggle("zoomed");
 }
 
