@@ -13,7 +13,7 @@ const translations = {
   en: {
     "meta.title": "Ahmed Ashraf | Full-Stack Developer",
     "meta.desc":
-      "Portfolio of Ahmed Ashraf, a software engineer building full-stack web applications with React, Node.js, PostgreSQL and ASP.NET Core.",
+      "Portfolio of Ahmed Ashraf, a software engineer building full-stack web and mobile applications with React, React Native, TypeScript, Node.js, PostgreSQL and ASP.NET Core.",
     "nav.toggle": "Toggle navigation",
     "nav.about": "About",
     "nav.skills": "Skills",
@@ -288,7 +288,7 @@ const translations = {
   ar: {
     "meta.title": "أحمد أشرف | مطوّر Full-Stack",
     "meta.desc":
-      "الموقع الشخصي لأحمد أشرف، مهندس برمجيات يبني تطبيقات ويب متكاملة باستخدام React وNode.js وPostgreSQL وASP.NET Core.",
+      "الموقع الشخصي لأحمد أشرف، مهندس برمجيات يبني تطبيقات ويب وموبايل متكاملة باستخدام React وReact Native وTypeScript وNode.js وPostgreSQL وASP.NET Core.",
     "nav.toggle": "تبديل القائمة",
     "nav.about": "نبذة",
     "nav.skills": "المهارات",
