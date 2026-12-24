@@ -27,7 +27,7 @@ const translations = {
     "hero.name": "Ahmed Ashraf",
     "hero.role": "Software Engineer",
     "hero.text":
-      "I design and develop complete systems, from the database and REST API to a clean, responsive interface. My work focuses on React, Node.js and PostgreSQL, plus ASP.NET Core MVC with SQL Server, with real features like authentication, permissions and multi-language support.",
+      "I design and develop complete systems, from the database and REST API to a clean, responsive interface. My work focuses on React, React Native, TypeScript, Node.js and PostgreSQL, plus ASP.NET Core MVC with SQL Server, with real features like authentication, permissions and multi-language support.",
     "hero.cta1": "View my work",
     "hero.cta2": "Get in touch",
     "hero.cv": "Download CV",
@@ -41,7 +41,7 @@ const translations = {
     "about.eyebrow": "About me",
     "about.title": "Turning requirements into working products",
     "about.p1":
-      "I am a software engineer who enjoys building complete products from scratch. I am comfortable working across the whole stack: analyzing requirements, modeling the database, writing the API, building the interface people actually use, and deploying it to a production server.",
+      "I am a software engineer who enjoys building complete products from scratch. I am comfortable working across the whole stack: analyzing requirements, modeling the database, writing the API, building the interface people actually use, and deploying it to a production server. I build web apps with React and mobile apps with React Native, using TypeScript.",
     "about.p2":
       "I care about the details that make an application feel finished: input validation, safe data handling, role-based access, and a layout that works in both Arabic and English.",
     "about.v1.title": "End-to-end ownership",
@@ -302,7 +302,7 @@ const translations = {
     "hero.name": "أحمد أشرف",
     "hero.role": "مهندس برمجيات",
     "hero.text":
-      "أصمّم وأطوّر أنظمة متكاملة، بدءًا من قاعدة البيانات وواجهة REST API وصولًا إلى واجهة مستخدم نظيفة ومتجاوبة. يتركّز عملي على React، وNode.js، وPostgreSQL، إضافةً إلى ASP.NET Core MVC مع SQL Server، مع ميزات حقيقية مثل المصادقة والصلاحيات ودعم تعدد اللغات.",
+      "أصمّم وأطوّر أنظمة متكاملة، بدءًا من قاعدة البيانات وواجهة REST API وصولًا إلى واجهة مستخدم نظيفة ومتجاوبة. يتركّز عملي على React، وReact Native، وTypeScript، وNode.js، وPostgreSQL، إضافةً إلى ASP.NET Core MVC مع SQL Server، مع ميزات حقيقية مثل المصادقة والصلاحيات ودعم تعدد اللغات.",
     "hero.cta1": "شاهد أعمالي",
     "hero.cta2": "تواصل معي",
     "hero.cv": "تحميل السيرة الذاتية",
@@ -316,7 +316,7 @@ const translations = {
     "about.eyebrow": "نبذة عني",
     "about.title": "أحوّل المتطلبات إلى منتجات تعمل فعليًا",
     "about.p1":
-      "أنا مهندس برمجيات أستمتع ببناء منتجات متكاملة من الصفر. أعمل بارتياح على كامل مراحل التطوير: تحليل المتطلبات، وتصميم قاعدة البيانات، وكتابة واجهة API، وبناء الواجهة التي يستخدمها الناس، ثم نشرها على خادم الإنتاج.",
+      "أنا مهندس برمجيات أستمتع ببناء منتجات متكاملة من الصفر. أعمل بارتياح على كامل مراحل التطوير: تحليل المتطلبات، وتصميم قاعدة البيانات، وكتابة واجهة API، وبناء الواجهة التي يستخدمها الناس، ثم نشرها على خادم الإنتاج. أبني تطبيقات الويب باستخدام React وتطبيقات الموبايل باستخدام React Native مع TypeScript.",
     "about.p2":
       "أهتم بالتفاصيل التي تجعل التطبيق يبدو مكتملًا: التحقق من المدخلات، والتعامل الآمن مع البيانات، والتحكم في الوصول حسب الأدوار، وتصميم يعمل بالعربية والإنجليزية.",
     "about.v1.title": "مسؤولية كاملة عن المنتج",
