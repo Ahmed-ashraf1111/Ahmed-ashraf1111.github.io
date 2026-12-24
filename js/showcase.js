@@ -294,6 +294,26 @@ showcases.forEach(function (p) {
   firstProject.before(buildShowcase(p));
 });
 
+// main.js runs before these cards exist, so they need their own reveal observer
+if (!reduceMotion && "IntersectionObserver" in window) {
+  const showcaseObserver = new IntersectionObserver(
+    function (entries, observer) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.05 },
+  );
+
+  document.querySelectorAll(".showcase").forEach(function (el) {
+    el.classList.add("reveal");
+    showcaseObserver.observe(el);
+  });
+}
+
 document.querySelectorAll("[data-video]").forEach(function (button) {
   button.addEventListener("click", function () {
     // Phones get the full screen Drive player, the small popup is hard to use there
