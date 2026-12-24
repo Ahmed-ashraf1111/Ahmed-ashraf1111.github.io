@@ -31,3 +31,14 @@
   .showcase .project-links { display: grid; grid-template-columns: 1fr 1fr; }
   .showcase .project-links a { grid-column: 1 / -1; }
 }
+
+/* Small play triangle on the video buttons */
+[data-video]::before {
+  content: "";
+  display: inline-block;
+  vertical-align: middle;
+  margin-inline-end: 8px;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 8px solid currentColor;
+}
