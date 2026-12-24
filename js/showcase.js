@@ -105,6 +105,15 @@ translations.ar["sh.demo"] = "شاهد العرض";
 translations.ar["sh.walk"] = "الشرح الكامل";
 
 function shot(name, className, title) {
+  // Phone screenshots are portrait, all other screenshots are 1920x1080
+  const phoneSizes = {
+    "timetracker-4-clock": 'width="592" height="1280"',
+    "timetracker-5-history": 'width="592" height="1280"',
+    "cleaning-4-rooms": 'width="740" height="1600"',
+    "cleaning-5-checklist": 'width="740" height="1600"',
+  };
+  const size = phoneSizes[name] || 'width="1920" height="1080"';
+
   return (
     '<button type="button" class="shot ' +
     className +
@@ -114,7 +123,9 @@ function shot(name, className, title) {
     title +
     '"><img src="images/' +
     name +
-    '.png" alt="' +
+    '.png" ' +
+    size +
+    ' alt="' +
     title +
     ' screenshot" loading="lazy"></button>'
   );
